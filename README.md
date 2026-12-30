@@ -1,4 +1,3 @@
-@@ -0,0 +1,99 @@
 # BreathSense
 
 **Multi-Biomarker Breath Analysis with AI for Non-Invasive Diabetes Monitoring**
