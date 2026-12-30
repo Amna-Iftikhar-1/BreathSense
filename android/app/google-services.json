@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "496324201390",
+    "firebase_url": "https://esp32-5611e-default-rtdb.firebaseio.com",
+    "project_id": "esp32-5611e",
+    "storage_bucket": "esp32-5611e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:496324201390:android:1acd5c99862a097bafd63f",
+        "android_client_info": {
+          "package_name": "com.breathsense.breathsense"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGSFXq1wE9z2mW5MoiJ-RJSaFBrka0N-8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
