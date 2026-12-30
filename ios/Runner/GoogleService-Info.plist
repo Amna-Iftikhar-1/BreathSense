@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  PLACEHOLDER FILE — iOS is NOT yet configured for Firebase.
+
+  The Android app IS configured. To enable iOS:
+    1. Firebase console → project "esp32-5611e" → add an iOS app
+       with bundle ID com.breathsense.breathsense
+    2. Download GoogleService-Info.plist and replace this file
+    3. Re-run FlutterFire for project esp32-5611e with iOS bundle ID
+       com.breathsense.breathsense
+
+  Do not add values here by hand — the API key and app ID are issued per
+  platform by Firebase and this file must match what the console issues.
+-->
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>REPLACE_WITH_IOS_API_KEY</string>
+	<key>GCM_SENDER_ID</key>
+	<string>496324201390</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.breathsense.breathsense</string>
+	<key>PROJECT_ID</key>
+	<string>esp32-5611e</string>
+	<key>STORAGE_BUCKET</key>
+	<string>esp32-5611e.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false/>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false/>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true/>
+	<key>IS_GCM_ENABLED</key>
+	<true/>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true/>
+	<key>GOOGLE_APP_ID</key>
+	<string>REPLACE_WITH_IOS_APP_ID</string>
+	<key>DATABASE_URL</key>
+	<string>https://esp32-5611e-default-rtdb.firebaseio.com/</string>
+</dict>
+</plist>
